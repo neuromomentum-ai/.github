@@ -1,6 +1,6 @@
 # NeuroMomentum
 
-Open-source tools for safe AI agent flows in Laravel, made in Vilnius, Lithuania.
+Open-source AI agents and agent tools for Laravel, made in Vilnius, Lithuania.
 
 ## Plexus
 
@@ -15,6 +15,12 @@ Draw a flow as a graph of nodes, keep every version of it in your own database, 
 - Started from your code, the queue, a schedule or a webhook
 
 Plexus is being prepared for its first public release, v0.3.0; its repository opens with it.
+
+## ProfiltAgent
+
+**A self-hosted agent that builds a verified company profile** from the registry, the official site, the open web and the news. Every field carries its source and a verification status.
+
+→ [neuromomentum-ai/ProfiltAgent](https://github.com/neuromomentum-ai/ProfiltAgent)
 
 ## Contact
 
