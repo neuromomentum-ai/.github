@@ -14,7 +14,7 @@ Draw a flow as a graph of nodes, keep every version of it in your own database, 
 - Rate limits, budgets and a breaker in front of every run
 - Started from your code, the queue, a schedule or a webhook
 
-Plexus is being prepared for its first public release, v0.3.0; its repository opens with it.
+→ [neuromomentum-ai/plexus](https://github.com/neuromomentum-ai/plexus)
 
 ## ProfiltAgent
 
